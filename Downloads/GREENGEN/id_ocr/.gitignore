@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Project specific - Large model files
+**/phi3_model_files/*.blob
+**/phi3_model_files/*.gguf
+**/phi3_model_files/*.bin
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+**/events.jsonl
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Processed output files (optional - remove if you want to track results)
+*_result.json
+*_raw.txt
+
+# Test/processed images (optional - remove if you want to track)
+**/documenti essenziali/**/*.png
+**/documenti essenziali/**/*.jpg
+**/documenti essenziali/**/*.jpeg
+**/documenti essenziali/**/*.webp
+
+# Keep folder structure but ignore content in client folders
+**/client_*/*
+
+# ZIP files
+*.zip
+
+# Data directories
+data/
+
