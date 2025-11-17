@@ -1,0 +1,12 @@
+paddlepaddle
+paddleocr
+Pillow
+transformers
+llama-cpp-python
+watchdog
+psutil
+flask
+plyer
+win10toast
+requests
+
